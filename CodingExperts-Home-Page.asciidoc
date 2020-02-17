@@ -1,0 +1,12 @@
+Welcome to CodingExperts!
+
+We are a group which will be responsible for producing an gaming review application. This application will allow users to rate their favourite games and allow other members of the community to come together in a forum based application. Reviewing each product individually. Responsibilities of the system are documented on each user page.
+
+Members:
+- Kacper (Developer)
+- Mahdi (Analyst)
+- Joe (Developer)
+- Tom (Developer)
+- Suraj (Analyst)
+
+Each member of the group is allocated a role which are more detailed in the individual pages made by the user.
