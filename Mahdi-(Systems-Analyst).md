@@ -4,5 +4,8 @@ I will also be responsible for modelling diagrams(UML diagram), designing the sy
 
 The documentation i'm responsible are:
 
-Use-Case
+* Use-Case Diagram
+* Entity Relationship Diagram
+* UML Diagram 
+
  
