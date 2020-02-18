@@ -1,10 +1,6 @@
 Welcome to CodingExperts!
 
-We are a group which will be responsible for producing an gaming review application. This application will be called Game.Reviews and the logo will be as follows:
-
-
-
-This application will allow users to rate their favourite games and allow other members of the community to come together in a forum based application. Reviewing each product individually. Responsibilities of the system are documented on each user page.
+We are a group which will be responsible for producing an gaming review application. This application will allow users to rate their favourite games and allow other members of the community to come together in a forum based application. Reviewing each product individually. Responsibilities of the system are documented on each user page.
 
 Members:
 - Kacper (Developer)
