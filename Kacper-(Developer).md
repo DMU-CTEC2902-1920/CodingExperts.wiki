@@ -5,10 +5,12 @@ I have chosen to undertake the role of the developer of the system as I believe 
 
 Project Requirements:
 I will be creating a games review website capable of managing two user accounts.
+
 Admin- 
 
 The ability to manage user accounts/comments (blocking users, deleting comments etc). 
 The admin will also be responsible for adding new games and descriptions and managing the programs algorithms and uploading trailers. 
+
 User- 
 
 User will be able to add comments (game & developer), review games, rate each games. If a user is caught uploading offensive comments his account may be influenced.
