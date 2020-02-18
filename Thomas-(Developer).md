@@ -1,0 +1,3 @@
+The role that I have chosen to be as part of the team is a Developer, who will help towards the coding aspects of the system and making sure any and all of the functions that are required in our system and working as intended. I chose this role over the other potential roles due to my past experience with programming in a multitude of different programming languages including C# and HTML in Visual Studio allowing me to use past knowledge of the program to further our efforts significantly. I also do not find myself as capable of producing high quality documentation and diagrams as my other team members are, such as accurate use case diagrams and therefore am less suited to the role of Anaylst.
+
+As well as this I am a good 
