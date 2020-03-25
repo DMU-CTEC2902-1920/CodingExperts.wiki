@@ -7,9 +7,9 @@ My role involves producing detailed and helpful documentation for the developers
 The documentation will include the following:
 
 - Initial Documentation (done by myself & Mahdi) - A brief specifying each and every system role and what the role can do.
-- Entity Relationship Diagram (done by Mahdi) - To model a relational database with all necessary attributes for the system to store.
+- Entity Relationship Diagram (done by Suraj) - To model a relational database with all necessary attributes for the system to store.
 - Use Case Diagram (done by Mahdi) - To understand the roles of system users and what goals should they be able to accomplish in the system.
 - Class Diagram (done by Suraj) - To know how the classes in the project are connected with each other.
-- UI Diagram (done by Suraj - To show each process of the application in detail.
+- UI Diagram (done by Mahdi) - To show each process of the application in detail.
 
 ***Team Game.Review***
